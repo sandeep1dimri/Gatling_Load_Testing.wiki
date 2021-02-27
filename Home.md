@@ -9,4 +9,10 @@ and then run the main file from https://bitbucket.org/Radio_fixed/sqliteforkarat
 2nd: git clone https://SimpleAppDesigner@bitbucket.org/Radio_fixed/sqliteforkarate.git and then run main.py
 
 ## Gatling script (maven)
+1st. Clone  https://github.com/sandeep1dimri/Gatling_Load_Testing.git
+2nd run pom file with goal: mvn gatling:test
+
+successful maven run will generate the report @ ..target/gatling/mylistload-20210227035952051/index.html
+
+
 
